@@ -1,0 +1,9 @@
+{
+  "type": "preload-native",
+  "name": "Redstone Tweaks",
+  "author": "yuuwa914 (reproduction of Zitsuin's Redstone Tweaks)",
+  "version": "0.1.2-beta",
+  "entry": "libRedstoneTweaks.so",
+  "overwrite_files": [],
+  "overwrite_folders": []
+}
